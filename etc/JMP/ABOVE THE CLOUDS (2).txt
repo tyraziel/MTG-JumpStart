@@ -16,7 +16,7 @@ ABOVE THE CLOUDS (2)
 1 Lofty Denial
 //Enchantments (1)
 1 Capture Sphere
-//Lands (6)
+//Lands (7)
 1 Thriving Isle
 5 Island
 1 Above the Clouds Island
