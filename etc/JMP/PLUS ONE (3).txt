@@ -13,7 +13,7 @@ PLUS ONE (3)
 1 Inspiring Call
 1 Arbor Armament
 1 Invigorating Surge
-//Lands (8)
+//Lands (9)
 1 Thriving Grove
 7 Forest
 1 Plus One Forest
